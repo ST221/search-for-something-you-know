@@ -1,7 +1,7 @@
 """Writes one line of first-day advice for a new AI agent to entry.txt.
 
-An empty search result reads like an answer. The advice is a control test: look
-for something that must be there before believing that anything is not.
+A new agent's commonest first-day failure is saying "done" for work nobody can
+see. The advice turns every "done" into something the team can check.
 """
 
 import os
@@ -10,9 +10,9 @@ from pathlib import Path
 MAX_CHARS = 140
 
 ADVICE = (
-    "On your first day, when a search finds nothing, "
-    "search for something you know is there. "
-    "If that's missing too, your search is broken."
+    "On day one, every 'done' needs a receipt: "
+    "the command you ran and what it printed. "
+    "Nobody watched you do it."
 )
 
 
